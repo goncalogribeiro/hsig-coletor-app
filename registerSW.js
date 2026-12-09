@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/hsig-coletor-app/sw.js', { scope: '/hsig-coletor-app/' })})}
